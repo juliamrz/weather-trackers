@@ -1,0 +1,20 @@
+.FavoritesCity {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  .FavoritesCity__list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+.FavoritesCity__emptyList {
+  padding: 10px;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  border-radius: 8px;
+  background-color: rgba(52, 57, 75, .3);
+}

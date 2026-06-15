@@ -1,0 +1,9 @@
+.App {
+  display: grid;
+  gap: 40px;
+
+  .App__header {
+    display: grid;
+    gap: 20px;
+  }
+}

@@ -1,0 +1,43 @@
+.HourlyForecastCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.HourlyForecastCard__temp {
+  font-size: 30px;
+  color: white;
+  font-weight: bold;
+}
+
+.HourlyForecastCard__hours {
+  color: white;
+  font-size: 20px;
+}
+
+.HourlyForecastCard__desc {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+
+.HourlyForecastCard__humidity, .HourlyForecastCard__windSpeed {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+@media (max-width: 1024px) {
+  .HourlyForecastCard {
+    padding: 25px 10px;
+  }
+
+  .HourlyForecastCard__temp {
+    font-size: 24px;
+  }
+  .HourlyForecastCard__desc {
+    font-size: 16px;
+  }
+}
+

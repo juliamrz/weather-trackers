@@ -1,0 +1,23 @@
+.HourlyForecast {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+@media (max-width: 830px) {
+  .HourlyForecast {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .HourlyForecast {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 429px) {
+  .HourlyForecast {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

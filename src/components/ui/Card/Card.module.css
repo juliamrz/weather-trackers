@@ -1,0 +1,14 @@
+.Card {
+  display: flex;
+  flex-direction: column;
+  background-color: rgba(7, 16, 30);
+  border-radius: 15px;
+  border: solid 1px rgba(21, 29, 35);
+  padding: 30px;
+}
+
+@media (max-width: 650px) {
+  .Card {
+    padding: 20px;
+  }
+}

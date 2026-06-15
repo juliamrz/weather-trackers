@@ -1,0 +1,30 @@
+.FavoritesCityCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 10px 10px 20px;
+  border-radius: 5px;
+  border: 1px solid #715236;
+  gap: 10px;
+  width: 200px;
+}
+
+.FavoritesCityCard:hover {
+  cursor: pointer;
+}
+
+.FavoritesCityCard__removeBtn {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #E98510;
+  background-color: #715236;
+  border: none;
+  border-radius: 50%;
+  outline: none;
+  position: relative;
+  z-index: 999;
+}

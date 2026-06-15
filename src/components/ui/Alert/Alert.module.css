@@ -1,0 +1,10 @@
+.Alert {
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.Alert__error {
+  background-color: rgba(231, 28, 89, 0.31);
+  color: #E71C59;
+}
